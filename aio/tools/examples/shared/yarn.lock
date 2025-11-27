@@ -166,10 +166,10 @@
     symbol-observable "4.0.0"
     yargs "17.6.0"
 
-"@angular/common@^15.0.0-rc.1":
-  version "15.0.0-rc.1"
-  resolved "https://registry.yarnpkg.com/@angular/common/-/common-15.0.0-rc.1.tgz#385aa9a1f860a9ac1e9602001fea10cb5e8ca124"
-  integrity sha512-Oc1kC7LmpRWGvUOBVple8iDL8ukPb9gEqDODYujVTbAAsELmVnmAqSapb7DhSQoYhgKRHRfNyguueA+M6ePf6g==
+"@angular/common@^19.2.16":
+  version "19.2.16"
+  resolved "https://registry.yarnpkg.com/@angular/common/-/common-19.2.16.tgz#2ce9c21b7f2181e6d6ab85c346ad6280ef83e23b"
+  integrity sha512-sugztO7XIiLRoVjn0WJK9ooBm9zejsqlE5k4ZGvy1zFafM8LMjFHwD4KymN8JB3AOb7Ad4lJHVq1IvwWnpqeWw==
   dependencies:
     tslib "^2.3.0"
 

@@ -21,7 +21,7 @@
   "repository": {},
   "dependencies": {
     "@angular/animations": "^15.0.0-rc.1",
-    "@angular/common": "^15.0.0-rc.1",
+    "@angular/common": "^19.2.16",
     "@angular/compiler": "^15.0.0-rc.1",
     "@angular/core": "^15.0.0-rc.1",
     "@angular/elements": "^15.0.0-rc.1",
