@@ -6,7 +6,7 @@
     "@angular/animations": "15.0.1",
     "@angular/common": "15.0.1",
     "@angular/compiler": "15.0.1",
-    "@angular/core": "15.0.1",
+    "@angular/core": "19.2.18",
     "@angular/platform-browser": "15.0.1",
     "@angular/platform-browser-dynamic": "15.0.1",
     "rxjs": "^7.5.2",
